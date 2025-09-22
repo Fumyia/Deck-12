@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Street Destroyer Pro",
+    "description": "Ultimate street skating shoe with reinforced ollie area and impact protection. Built for heavy sessions and technical tricks.",
+    "price": 189,
+    "stock": 25,
+    "category": "Street",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/1407354/pexels-photo-1407354.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  },
+  {
+    "name": "Grind Machine Elite",
+    "description": "Professional-grade skate shoe with superior grip and durability. Perfect for rail slides and ledge tricks.",
+    "price": 156,
+    "stock": 30,
+    "category": "Street",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  },
+  {
+    "name": "Vert Killer X1",
+    "description": "High-top design for vert skating with ankle support and cushioned sole for big air landings.",
+    "price": 145,
+    "stock": 20,
+    "category": "Vert",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/2562992/pexels-photo-2562992.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  },
+  {
+    "name": "Concrete Crusher",
+    "description": "Technical skating shoe with advanced board feel and precision control for flip tricks and technical lines.",
+    "price": 199,
+    "stock": 15,
+    "category": "Tech",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  },
+  {
+    "name": "Rail Slide Beast",
+    "description": "Pro model with reinforced side panels and sticky rubber compound for maximum grip on rails.",
+    "price": 134,
+    "stock": 40,
+    "category": "Pro Models",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/1407354/pexels-photo-1407354.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  },
+  {
+    "name": "Old School Legend",
+    "description": "Classic skate shoe design with modern materials. Timeless style meets contemporary performance.",
+    "price": 178,
+    "stock": 35,
+    "category": "Classic",
+    "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+    "images": ["https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg?auto=compress&cs=tinysrgb&w=800"]
+  }
+]
